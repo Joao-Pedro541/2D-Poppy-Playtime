@@ -23,7 +23,7 @@ class Game(ShowBase):
         self.set_background_color(0.1, 0.1, 0.1, 1)
 
         base.disableMouse()
-        
+        print("test")
         self.player = self.loader.loadModel("Assets\player\TestPlayer")
         self.tex = self.loader.loadTexture("Assets\player\playerTest.png")
         self.player.setTexture(self.tex, 1)
